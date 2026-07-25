@@ -1,2 +1,13 @@
 @import "tailwindcss";
 
+body{
+    width:100%;
+    align-items:center;
+    min-width: 320px;
+    height:auto;
+    
+}
+.bootombar{
+    left:50%;
+    transform:translateX(-50%)
+}
