@@ -1,10 +1,11 @@
 import BootomBar from "./components/BootomBar";
+import HeroBanner from "./components/HeroBanner";
 import Navbar from "./components/Navbar";
 
 const App = () =>{
-  return <div className="app w-[90%] bg-black mx-auto h-auto shrink-0 relative ">
+  return <div className="app w-[90%] bg-red-300 mx-auto h-auto shrink-0 relative ">
    <Navbar/>
-   <div className="h-800 bg-red-700">dfkdfio</div>
+   <HeroBanner/>
    <BootomBar/>
    
   </div>

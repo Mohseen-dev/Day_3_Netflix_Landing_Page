@@ -3,7 +3,7 @@ import { IoIosNotifications } from "react-icons/io";
 
 const Navbar = () => {
   return (
-    <div className="navbar w-full  bg-black flex justify-between items-center p-2  sticky top-0 shrink-0">
+    <div className="navbar w-full  bg-black flex justify-between items-center p-2  sticky top-0 shrink-0 z-10">
       <div className="logo w-max  bg-redfdd-500">
         <h1 className="text-2xl sm:text-3xl font-semibold text-red-600 tracking-wider">
           Netflix
