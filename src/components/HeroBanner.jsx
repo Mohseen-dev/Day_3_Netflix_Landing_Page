@@ -36,7 +36,7 @@ const HeroBanner = () => {
           </button>
         </div>
       </div>
-      <div className="overlay bg-black w-full h-full  absolute top-0 opacity-[.8]"></div>
+      <div className="overlay bg-black w-full h-full  absolute top-0 opacity-[]"></div>
     </div>
   );
 };
