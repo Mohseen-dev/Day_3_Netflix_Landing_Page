@@ -5,9 +5,13 @@ body{
     align-items:center;
     min-width: 320px;
     height:auto;
+    background-color: black;
     
 }
 .bootombar{
     left:50%;
     transform:translateX(-50%)
+}
+.movieRow::-webkit-scrollbar{
+    display:none
 }

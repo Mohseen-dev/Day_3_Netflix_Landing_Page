@@ -1,6 +1,6 @@
 const HeroBanner = () => {
   return (
-    <div className="w-full h-min mt-5 relative">
+    <div className="w-full h-min  relative">
       {/* <div className="imgBanner w-full h-full bg-[url(https://getwallpapers.com/wallpaper/full/9/3/4/1267903-widescreen-movie-poster-wallpaper-1920x1080-smartphone.jpg)] bg-cover bg-no-repeat"></div> */}
       <div className="w-full h-full shrink-0 ">
         <img
@@ -36,7 +36,7 @@ const HeroBanner = () => {
           </button>
         </div>
       </div>
-      <div className="overlay bg-black w-full h-full  absolute top-0 opacity-[]"></div>
+      <div className="overlay bg-black w-full h-full  absolute top-0 opacity-[.8]"></div>
     </div>
   );
 };
